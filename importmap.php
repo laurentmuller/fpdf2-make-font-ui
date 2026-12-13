@@ -31,30 +31,15 @@ declare(strict_types=1);
  *     package_specifier?: string, // Remote "package-name/path" specifier, defaults to the import name
  *     type?: 'js'|'css'|'json',
  *     entrypoint?: bool,
+ *     esm?: bool,                 // Whether jsDelivr's ESM build is used, defaults to true
  * }>
  */
 return [
-    'app' => [
-        'path' => './assets/app.js', 'entrypoint' => true,
-    ],
-    'error' => [
-        'path' => './assets/error.js', 'entrypoint' => true,
-    ],
-    'theme' => [
-        'path' => './assets/theme.js',
-    ],
-    'bootstrap' => [
-        'version' => '5.3.9',
-    ],
-    '@popperjs/core' => [
-        'version' => '2.11.8',
-    ],
-    'bootstrap/dist/css/bootstrap.css' => [
-        'version' => '5.3.9',
-        'type' => 'css',
-    ],
-    'bootstrap/dist/css/bootstrap.min.css' => [
-        'version' => '5.3.9',
-        'type' => 'css',
-    ],
+    '@popperjs/core' => ['version' => '2.11.8'],
+    'app' => ['path' => './assets/app.js', 'entrypoint' => true],
+    'bootstrap' => ['version' => '5.3.9'],
+    'bootstrap/dist/css/bootstrap.css' => ['version' => '5.3.9', 'type' => 'css'],
+    'bootstrap/dist/css/bootstrap.min.css' => ['version' => '5.3.9', 'type' => 'css'],
+    'error' => ['path' => './assets/error.js', 'entrypoint' => true],
+    'theme' => ['path' => './assets/theme.js'],
 ];
